@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ThinkUp — 核心問答題與思辨確認測驗</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="03d14c7dc0a3bbfa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#884D60',
+        'light-on-primary': '#FFF7F7',
+        'light-primary-container': '#6C3648',
+        'light-on-primary-container': '#FFF7F7',
+        'light-secondary': '#75575F',
+        'light-on-secondary': '#FFF7F7',
+        'light-secondary-container': '#FFD9E2',
+        'light-on-secondary-container': '#664A52',
+        'light-tertiary': '#72557B',
+        'light-on-tertiary': '#FFF7FB',
+        'light-tertiary-container': '#F0CBF8',
+        'light-on-tertiary-container': '#5C4166',
+        'light-error': '#A8364B',
+        'light-on-error': '#FFF7F7',
+        'light-error-container': '#FFDADC',
+        'light-on-error-container': '#6E0523',
+        'light-background': '#FFF8F8',
+        'light-on-background': '#3C2F32',
+        'light-surface': '#FFF8F8',
+        'light-surface-dim': '#EAD5D9',
+        'light-surface-bright': '#FFF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F2',
+        'light-surface-container': '#FCE9ED',
+        'light-surface-container-high': '#F7E3E7',
+        'light-surface-container-highest': '#F3DDE1',
+        'light-on-surface': '#3C2F32',
+        'light-surface-variant': '#F3DDE1',
+        'light-on-surface-variant': '#6B5B5F',
+        'light-outline': '#88767A',
+        'light-outline-variant': '#C1ADB1',
+        'light-inverse-surface': '#130D0E',
+        'light-inverse-on-surface': '#A69A9C',
+        'light-inverse-primary': '#F6ACC1',
+        'dark-primary': '#F3B6C7',
+        'dark-on-primary': '#5E3341',
+        'dark-primary-container': '#734553',
+        'dark-on-primary-container': '#FFDAE2',
+        'dark-secondary': '#E3BDC6',
+        'dark-on-secondary': '#533940',
+        'dark-secondary-container': '#4E343C',
+        'dark-on-secondary-container': '#DBB6BF',
+        'dark-tertiary': '#FADCFF',
+        'dark-on-tertiary': '#65496F',
+        'dark-tertiary-container': '#F0CBF8',
+        'dark-on-tertiary-container': '#5C4166',
+        'dark-error': '#F97386',
+        'dark-on-error': '#490013',
+        'dark-error-container': '#871C34',
+        'dark-on-error-container': '#FF97A3',
+        'dark-background': '#130D0E',
+        'dark-on-background': '#F6E0E4',
+        'dark-surface': '#130D0E',
+        'dark-surface-dim': '#130D0E',
+        'dark-surface-bright': '#36292C',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#191113',
+        'dark-surface-container': '#211719',
+        'dark-surface-container-high': '#271D1F',
+        'dark-surface-container-highest': '#2F2226',
+        'dark-on-surface': '#F6E0E4',
+        'dark-surface-variant': '#2F2226',
+        'dark-on-surface-variant': '#BAA6AA',
+        'dark-outline': '#827175',
+        'dark-outline-variant': '#534448',
+        'dark-inverse-surface': '#FFF8F8',
+        'dark-inverse-on-surface': '#5C5354',
+        'dark-inverse-primary': '#81515F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "Instrument Sans", "Noto Sans TC", sans-serif;
+    }
+    .font-headline {
+      font-family: "Wix Madefor Display", "Noto Sans TC", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-light-surface relative">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/60 px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="返回上一頁" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <div class="flex flex-col min-w-0">
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">核心問答與思辨確認</h1>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">校園食物浪費減量與剩食共享機制</span>
+        </div>
+      </div>
+
+      <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md tabular-nums shrink-0">
+        步驟 6/6
+      </span>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-4 pt-5 pb-28 flex flex-col gap-5">
+
+      <!-- Quiz Progress Card -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex flex-col gap-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">確認有邊使用 AI 邊思考</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant tabular-nums">第 2 / 2 題</span>
+        </div>
+        <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+          <div class="h-full w-full rounded-full bg-light-primary"></div>
+        </div>
+      </article>
+
+      <!-- Question 1: Critical Thinking Scenario Choice -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col gap-4">
+        <header class="flex items-start justify-between gap-2">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-1.5 text-light-primary">
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">quiz</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md">題目 1 · 觀念辨析</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+              AI 建議在宿舍區設「匿名保溫櫃」，但你查核後發現攤商最在意食安責任。決定方案前，最關鍵的驗證步驟是？
+            </h2>
+          </div>
+        </header>
+
+        <div id="quiz-options" class="flex flex-col gap-2.5" role="radiogroup" aria-label="思辨選擇題">
+          <button type="button" data-correct="false" class="quiz-option w-full text-left rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-start gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="option-dot mt-0.5 w-4 h-4 rounded-full border border-light-outline shrink-0 flex items-center justify-center"></span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">直接採納 AI 建議，因為匿名取餐能解決學生心理門檻</span>
+          </button>
+
+          <button type="button" data-correct="true" aria-checked="true" class="quiz-option w-full text-left rounded-md bg-light-secondary-container/50 border border-light-primary p-3.5 flex items-start gap-3 transition-colors duration-state-change">
+            <span class="option-dot mt-0.5 w-4 h-4 rounded-full border-4 border-light-primary bg-light-surface-container-lowest shrink-0"></span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">先界定食物保存時限與攤商免責條款，再測試取餐意願</span>
+          </button>
+
+          <button type="button" data-correct="false" class="quiz-option w-full text-left rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-start gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="option-dot mt-0.5 w-4 h-4 rounded-full border border-light-outline shrink-0 flex items-center justify-center"></span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">請 AI 再生成 5 個替代方案，挑選字數最完整的版本</span>
+          </button>
+
+          <button type="button" data-correct="false" class="quiz-option w-full text-left rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-start gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="option-dot mt-0.5 w-4 h-4 rounded-full border border-light-outline shrink-0 flex items-center justify-center"></span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">先做學生問卷就好，攤商端的法規限制之後再處理</span>
+          </button>
+        </div>
+
+        <!-- Instant Reasoning Feedback -->
+        <div id="quiz-feedback" class="rounded-md bg-success-container text-on-success-container p-3.5 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-[18px] mt-0.5 shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col gap-0.5">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">思辨邏輯正確</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">
+              你沒有盲從 AI 的「匿名取餐」點子，而是把自己的食安查核納入決策前提，這代表你有保持獨立判斷！
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Question 2: Own-Words Synthesis Verification -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col gap-4">
+        <header class="flex flex-col gap-1">
+          <div class="flex items-center gap-1.5 text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">record_voice_over</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">題目 2 · 用自己的話說明</span>
+          </div>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            哪一部分是你自己發現的，哪一部分是 AI 協助延伸的？
+          </h2>
+        </header>
+
+        <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">我的簡答總結</span>
+          <textarea rows="3" placeholder="用 1–2 句話區分你的原創觀察與 AI 提供的延伸視角..." class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3.5 py-3 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:bg-light-surface-container-lowest transition-colors duration-state-change resize-none">「資訊更新慢與取餐尷尬」是我觀察到的核心問題；AI 協助我把解法延伸成保溫櫃實驗，最後我再補上食安時限的查核。</textarea>
+        </label>
+
+        <footer class="pt-1">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="finish-quiz-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container active:scale-[0.99] transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-lg">完成測驗，查看思考分析報告</span>
+          </button>
+          <div id="finish-feedback" class="hidden mt-2.5 rounded-md bg-light-secondary-container px-3.5 py-2.5 text-light-on-secondary-container text-body-md">
+            已通過思辨檢核！本次專題的「自主思考貢獻度」為 78%，正在前往分析報告。
+          </div>
+        </footer>
+      </article>
+
+    </main>
+
+    <!-- Bottom Navigation Shell (Verbatim Parity) -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">總覽</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">help_outline</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">提問</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">AI 協作</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fact_check</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">查核</span>
+      </a>
+      <a href="#" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">analytics</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">分析</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var options = document.querySelectorAll('.quiz-option');
+      var feedback = document.getElementById('quiz-feedback');
+      var finishBtn = document.getElementById('finish-quiz-btn');
+      var finishFeedback = document.getElementById('finish-feedback');
+
+      options.forEach(function (opt) {
+        opt.addEventListener('click', function () {
+          options.forEach(function (item) {
+            item.classList.remove('bg-light-secondary-container/50', 'border-light-primary');
+            item.classList.add('bg-light-surface-container-low', 'border-light-outline-variant');
+            item.setAttribute('aria-checked', 'false');
+            var dot = item.querySelector('.option-dot');
+            if (dot) {
+              dot.className = 'option-dot mt-0.5 w-4 h-4 rounded-full border border-light-outline shrink-0 flex items-center justify-center';
+            }
+          });
+
+          opt.classList.remove('bg-light-surface-container-low', 'border-light-outline-variant');
+          opt.classList.add('bg-light-secondary-container/50', 'border-light-primary');
+          opt.setAttribute('aria-checked', 'true');
+          var activeDot = opt.querySelector('.option-dot');
+          if (activeDot) {
+            activeDot.className = 'option-dot mt-0.5 w-4 h-4 rounded-full border-4 border-light-primary bg-light-surface-container-lowest shrink-0';
+          }
+
+          if (feedback) {
+            var isCorrect = opt.getAttribute('data-correct') === 'true';
+            if (isCorrect) {
+              feedback.className = 'rounded-md bg-success-container text-on-success-container p-3.5 flex items-start gap-2.5';
+              feedback.innerHTML = '<span class="material-symbols-outlined text-[18px] mt-0.5 shrink-0" style="font-variation-settings: \'FILL\' 1;" aria-hidden="true">check_circle</span><div class="flex flex-col gap-0.5"><span data-design-text-token="label-lg" class="font-body text-label-lg">思辨邏輯正確</span><p data-design-text-token="body-md" class="font-body text-body-md text-pretty">你沒有盲從 AI 的「匿名取餐」點子，而是把自己的食安查核納入決策前提，這代表你有保持獨立判斷！</p></div>';
+            } else {
+              feedback.className = 'rounded-md bg-warning-container text-on-warning-container p-3.5 flex items-start gap-2.5';
+              feedback.innerHTML = '<span class="material-symbols-outlined text-[18px] mt-0.5 shrink-0" style="font-variation-settings: \'FILL\' 1;" aria-hidden="true">info</span><div class="flex flex-col gap-0.5"><span data-design-text-token="label-lg" class="font-body text-label-lg">再想一下查核到的限制</span><p data-design-text-token="body-md" class="font-body text-body-md text-pretty">如果忽略了攤商最在意的食安與責任界定，方案可能無法真正落地喔。</p></div>';
+            }
+          }
+        });
+      });
+
+      if (finishBtn && finishFeedback) {
+        finishBtn.addEventListener('click', function () {
+          finishFeedback.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

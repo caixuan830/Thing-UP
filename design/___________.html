@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ThinkUp — 任務總覽與輸入自己想法</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="03d14c7dc0a3bbfa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#884D60',
+        'light-on-primary': '#FFF7F7',
+        'light-primary-container': '#6C3648',
+        'light-on-primary-container': '#FFF7F7',
+        'light-secondary': '#75575F',
+        'light-on-secondary': '#FFF7F7',
+        'light-secondary-container': '#FFD9E2',
+        'light-on-secondary-container': '#664A52',
+        'light-tertiary': '#72557B',
+        'light-on-tertiary': '#FFF7FB',
+        'light-tertiary-container': '#F0CBF8',
+        'light-on-tertiary-container': '#5C4166',
+        'light-error': '#A8364B',
+        'light-on-error': '#FFF7F7',
+        'light-error-container': '#FFDADC',
+        'light-on-error-container': '#6E0523',
+        'light-background': '#FFF8F8',
+        'light-on-background': '#3C2F32',
+        'light-surface': '#FFF8F8',
+        'light-surface-dim': '#EAD5D9',
+        'light-surface-bright': '#FFF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F2',
+        'light-surface-container': '#FCE9ED',
+        'light-surface-container-high': '#F7E3E7',
+        'light-surface-container-highest': '#F3DDE1',
+        'light-on-surface': '#3C2F32',
+        'light-surface-variant': '#F3DDE1',
+        'light-on-surface-variant': '#6B5B5F',
+        'light-outline': '#88767A',
+        'light-outline-variant': '#C1ADB1',
+        'light-inverse-surface': '#130D0E',
+        'light-inverse-on-surface': '#A69A9C',
+        'light-inverse-primary': '#F6ACC1',
+        'dark-primary': '#F3B6C7',
+        'dark-on-primary': '#5E3341',
+        'dark-primary-container': '#734553',
+        'dark-on-primary-container': '#FFDAE2',
+        'dark-secondary': '#E3BDC6',
+        'dark-on-secondary': '#533940',
+        'dark-secondary-container': '#4E343C',
+        'dark-on-secondary-container': '#DBB6BF',
+        'dark-tertiary': '#FADCFF',
+        'dark-on-tertiary': '#65496F',
+        'dark-tertiary-container': '#F0CBF8',
+        'dark-on-tertiary-container': '#5C4166',
+        'dark-error': '#F97386',
+        'dark-on-error': '#490013',
+        'dark-error-container': '#871C34',
+        'dark-on-error-container': '#FF97A3',
+        'dark-background': '#130D0E',
+        'dark-on-background': '#F6E0E4',
+        'dark-surface': '#130D0E',
+        'dark-surface-dim': '#130D0E',
+        'dark-surface-bright': '#36292C',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#191113',
+        'dark-surface-container': '#211719',
+        'dark-surface-container-high': '#271D1F',
+        'dark-surface-container-highest': '#2F2226',
+        'dark-on-surface': '#F6E0E4',
+        'dark-surface-variant': '#2F2226',
+        'dark-on-surface-variant': '#BAA6AA',
+        'dark-outline': '#827175',
+        'dark-outline-variant': '#534448',
+        'dark-inverse-surface': '#FFF8F8',
+        'dark-inverse-on-surface': '#5C5354',
+        'dark-inverse-primary': '#81515F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "Instrument Sans", "Noto Sans TC", sans-serif;
+    }
+    .font-headline {
+      font-family: "Wix Madefor Display", "Noto Sans TC", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-light-surface relative">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/60 px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">psychology</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">ThinkUp</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">先思考，再問 AI</span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="思考提醒與通知" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-4 pt-5 pb-28 flex flex-col gap-6">
+
+      <!-- Greeting & 6-Step Flow Overview -->
+      <section aria-labelledby="flow-heading" class="flex flex-col gap-3">
+        <div class="flex items-baseline justify-between gap-2">
+          <h1 id="flow-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">
+            開始你的專題思考
+          </h1>
+          
+        </div>
+
+        <!-- Minimalist 6-Step Progress Pills -->
+        <div class="grid grid-cols-3 gap-2" role="list" aria-label="思考循環步驟">
+          <div role="listitem" class="px-2.5 py-2 rounded-md bg-light-primary text-light-on-primary flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">1. 自己想法</span>
+          </div>
+          <div role="listitem" class="px-2.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">help_outline</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">2. 思考提問</span>
+          </div>
+          <div role="listitem" class="px-2.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">3. AI 協作</span>
+          </div>
+          <div role="listitem" class="px-2.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">4. 查核確認</span>
+          </div>
+          <div role="listitem" class="px-2.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">5. 查看分析</span>
+          </div>
+          <div role="listitem" class="px-2.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">quiz</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">6. 問答檢核</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 1 Card: Enter Your Own Idea First -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col gap-4">
+        <header class="flex items-start justify-between gap-3">
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">先寫下你的初步想法</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              在向 AI 尋求協助前，先用自己的話記錄專題切角與假設。
+            </p>
+          </div>
+          <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md tabular-nums shrink-0">
+            步驟 1/6
+          </span>
+        </header>
+
+        <form id="idea-form" class="flex flex-col gap-4">
+          <!-- COMPONENT: input-field-text -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">專題研究主題</span>
+            <input id="topic-input" type="text" value="校園食物浪費減量與剩食共享機制" placeholder="例如：校園食物浪費減量與剩食共享機制" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+          </label>
+
+          <!-- COMPONENT: input-field-textarea -->
+          <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">我的初步想法與假設</span>
+              <span id="char-count" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant tabular-nums">49 字</span>
+            </div>
+            <textarea id="idea-textarea" rows="4" placeholder="寫下你目前觀察到的現象、核心假設，或想驗證的研究問題..." class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3.5 py-3 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:bg-light-surface-container-lowest transition-colors duration-state-change resize-none">我覺得學生餐廳打烊前的剩食其實很多，但如果只靠校內社團手動媒合，資訊更新太慢，大家反而不會去領取。</textarea>
+          </label>
+
+          <!-- Quick Thinking Angle Chips -->
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">補充思考切角（點擊插入提示）：</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <!-- COMPONENT: chip-suggestion -->
+              <button data-component-id="chip-suggestion" data-component-type="chip" data-component-variant="suggestion" type="button" data-prompt="我預期主要受眾是：" class="angle-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary font-body text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">+ 預期受眾</span>
+              </button>
+              <button data-component-id="chip-suggestion" data-component-type="chip" data-component-variant="suggestion" type="button" data-prompt="這個假設可能的盲點是：" class="angle-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary font-body text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">+ 可能盲點</span>
+              </button>
+              <button data-component-id="chip-suggestion" data-component-type="chip" data-component-variant="suggestion" type="button" data-prompt="我想驗證的關鍵數據是：" class="angle-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-primary font-body text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">+ 驗證指標</span>
+              </button>
+            </div>
+          </div>
+
+          <footer class="pt-1 flex flex-col gap-2">
+            <!-- COMPONENT: button-with-icon -->
+            <button id="start-thinking-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container active:scale-[0.99] transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">psychology</span>
+              <span data-design-text-token="label-lg">記錄想法，進入思考提問</span>
+            </button>
+            <div id="submit-feedback" class="hidden rounded-md bg-light-secondary-container px-3.5 py-2.5 text-light-on-secondary-container text-body-md">
+              已封存你的原始想法！系統已根據「資訊更新太慢」的假設，準備好 3 個反問問題。
+            </div>
+          </footer>
+        </form>
+      </article>
+
+      <!-- Ongoing Research Tasks Section -->
+      <section aria-labelledby="tasks-heading" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 id="tasks-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">進行中的專題任務</h2>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant tabular-nums">共 3 件</span>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <!-- Task Card 1 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between gap-3 hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex flex-col gap-1.5 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-md tabular-nums">步驟 2/6</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">思考提問中</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">智慧校園永續能源專題</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">待回答 2 個引導提問，尚未呼叫 AI</p>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <!-- Task Card 2 -->
+          <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between gap-3 hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex flex-col gap-1.5 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-md tabular-nums">步驟 4/6</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-warning">待查核確認</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">銀髮族數位落差田野調查</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">AI 提供 3 筆研究數據，需核對原始來源</p>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <!-- Task Card 3 -->
+          <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between gap-3 hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex flex-col gap-1.5 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-md tabular-nums">步驟 6/6</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-success tabular-nums">問答檢核 92%</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">短影音演算法對注意力影響</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">已完成思考分析與獨立理解檢核</p>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <a href="#" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">總覽</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">help_outline</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">提問</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">AI 協作</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fact_check</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">查核</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">analytics</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md">分析</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var textarea = document.getElementById('idea-textarea');
+      var charCount = document.getElementById('char-count');
+      var chips = document.querySelectorAll('.angle-chip');
+      var submitBtn = document.getElementById('start-thinking-btn');
+      var feedback = document.getElementById('submit-feedback');
+
+      function updateCount() {
+        if (textarea && charCount) {
+          charCount.textContent = textarea.value.trim().length + ' 字';
+        }
+      }
+
+      if (textarea) {
+        textarea.addEventListener('input', updateCount);
+        updateCount();
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var promptText = chip.getAttribute('data-prompt');
+          if (!textarea || !promptText) return;
+          var current = textarea.value.trim();
+          textarea.value = current ? current + '\n' + promptText : promptText;
+          textarea.focus();
+          updateCount();
+        });
+      });
+
+      if (submitBtn && feedback) {
+        submitBtn.addEventListener('click', function () {
+          feedback.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

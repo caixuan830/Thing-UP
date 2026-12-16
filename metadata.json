@@ -1,0 +1,6 @@
+{
+  "name": "ThinkUp",
+  "description": "先思考，再問 AI 的專題思辨學習協作平台，透過六步驟引導思考、反思提問、AI 延伸協作、來源查核與思辨檢核。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
